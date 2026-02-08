@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add alarm</title>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./alarm.css">
+</head>
+<body>
+    <header class="alarms">
+        <div class="alarm-1">
+          <a href="./alarem.html"><i class="fa-solid fa-xmark"></i></a>  
+            <h1>Add alarm</h1>
+        </div>
+        <div>
+           <a href="./alarem.html"><i class="fa-solid fa-check"></i></a> 
+        </div>
+    </header>
+    <section style="display: flex; justify-content: center; align-items: center; gap: 20px; margin-top: 5%;">
+        <div id="alarmhour">
+            <!-- <p></p> -->
+        </div>
+           <div id="alarmmin">
+            <!-- <p>2</p> -->
+        </div>
+           <div id="am">
+            <!-- <p >am</p> -->
+        </div>
+    </section>
+    <section>
+        <div class="final-alarm">
+            <p id="finalhour"></p>
+            <p id="finalmin"></p>
+            <p id="finalampm"></p>
+            <button onclick="handle()">Add..</button>
+        </div>
+    </section>
+
+    <section class="final-result" id="finally">
+        <div style="display: flex; gap: 10px;" >
+        <p id="hourfinal"></p>
+        <p id="minfinal"></p>
+        <p id="ampmfinal"></p> 
+        </div>
+        <div class="rounded">
+            <p id="round"></p>
+        </div>
+    </section>
+    <div>
+        <audio id="audio">
+            <source src="">
+        </audio>
+    </div>
+    <script src="./addalarm.js"></script>
+</body>
+</html>

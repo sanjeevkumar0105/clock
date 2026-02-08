@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    margin: 0 10%;
+    font-size: 14px;
+    font-weight: 500;
+}
+.icon-1{
+    font-size: 22px;
+    margin-top: 10px;
+}
+.container{
+    font-size: 38px;
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+}
+.ampm{
+    font-size: 18px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+.space{
+    /* margin-right: 10px; */
+    width: 40px;
+    
+}
+.space1{
+    /* margin-right: 10px; */
+    width: 60px;
+}
+.space2{
+     width: 50px;
+}
+.week{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    font-weight: 600;
+}
+.plus{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    color: #fff;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 25%;
+    left: 43%;
+}
+.fa-plus{
+    font-size: 25px;
+}
+.alarms{
+    display: flex;
+}
+.alarm-1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+}
+.fa-xmark,.fa-check{
+    font-size: 25px;
+}
+#alarmhour,#alarmmin{
+    height: 180px;
+    /* background-color: black; */
+    color: black;
+    font-size: 25px;
+    overflow: auto;
+    padding: 0 15px;
+    text-align: center;
+}
+.final-alarm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    gap: 20px;
+    margin-top: 20%;
+}
+.final-result{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    height: 20px;
+    margin-top: 10%;
+    font-size: 25px;
+    font-weight: 600;
+    margin-left:  10%;
+    margin-right: 10%;
+}
+.rounded{
+    background-color: gray;
+    width: 50px;
+    height: 20px;
+    border-radius: 10px;
+}
+.rounded p{
+    
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    /* transition: all translateX;
+    transform: translateX(30px) */
+}
+#round {
+  transition: transform 0.3s ease;
+  background-color: red;
+}

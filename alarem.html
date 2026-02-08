@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alarm</title>
+   <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./alarm.css">
+
+</head>
+<body>
+    <header >
+        <div>
+            <h1>Alarm</h1>
+        </div>
+        <div>
+            <i class="fa-solid fa-ellipsis-vertical icon-1"></i>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <span id="hour" class="space" style="margin-left: -5px; margin-right: 5px; margin-bottom: -10px;">00 : </span>
+            <span>:</span>
+            <span id="min" class="space1">00:</span>
+            <span style="margin-left: -10px; margin-right: 5px; margin-bottom: -10px;">:</span>
+            <span id="sec" class="space2">00</span>
+            <span class="ampm" id="pmam">AM</span>
+        </div>
+        <section class="week">
+            <span id="days">Thu</span>
+            <span>,</span>
+            <span id="month" style="padding: 0 5px;">Feb 5</span>
+            <span id="day"></span>
+        </section>
+        <a href="./addalarm.html">
+        <section class="plus">
+            <i class="fa-solid fa-plus"></i>
+        </section>
+        </a>
+    </main>
+    <script src="./alarm.js"></script>
+</body>
+</html>
